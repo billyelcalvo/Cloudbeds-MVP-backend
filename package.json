@@ -1,0 +1,30 @@
+{
+  "name": "backend_so",
+  "version": "1.0.0",
+  "description": "Sistemas Operativos 2025-2",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diegoalonzomora/backend_so.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/diegoalonzomora/backend_so/issues"
+  },
+  "homepage": "https://github.com/diegoalonzomora/backend_so#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0",
+    "stripe": "^20.1.0"
+  }
+}
